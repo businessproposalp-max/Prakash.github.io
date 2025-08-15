@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Free Website</title>
+</head>
+<body>
+  <h1>Welcome to My Website</h1>
+  <div id="chatbot-container"></div>
+
+  <!-- Chatbot script from Botpress -->
+  <script src="https://cdn.botpress.cloud/webchat/v0/inject.js"></script>
+  <script>
+    window.botpressWebChat.init({
+      botId: "YOUR_BOTPRESS_BOT_ID",
+      hostUrl: "https://cdn.botpress.cloud/webchat/v0",
+      messagingUrl: "https://messaging.botpress.cloud",
+      clientId: "YOUR_BOTPRESS_BOT_ID",
+      botName: "Support Chat"
+    });
+  </script>
+</body>
+</html>
